@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=210&section=header&text=Dhilan%20Saluja&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Apps%20%E2%80%A2%20Games%20%E2%80%A2%20Robotics%20%E2%80%A2%20Research&descAlignY=60&descSize=18" width="100%" alt="Dhilan Saluja Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:2f3b7c,100:38bdae&height=210&section=header&text=Dhilan%20Saluja&fontSize=56&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Web%20Apps%20%E2%80%A2%20Games%20%E2%80%A2%20Robotics%20%E2%80%A2%20Research&descAlignY=60&descSize=18" width="100%" alt="Dhilan Saluja Header Banner" />
 </div>
 
 <p align="center">
@@ -30,7 +30,7 @@ focus:
   - Browser games & creative UI design
   - FTC Robotics & student research projects
 highlights:
-  - Built PHOENIX to search & probabilistically link 9.3M+ U.S. National Archives WWII records locally in the browser
+  - Built PHOENIX (9.3M+ WWII National Archives search tool)
   - Built the St. Mark's FTC middle school robotics site (SMrobotics)
   - Created Jelly-Run, a browser arcade game
 ```
@@ -115,5 +115,5 @@ highlights:
 </p>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=110&section=footer" width="100%" alt="Footer Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdae,50:2f3b7c,100:1a1b27&height=110&section=footer" width="100%" alt="Footer Banner" />
 </div>
