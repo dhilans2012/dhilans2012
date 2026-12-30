@@ -33,10 +33,10 @@
 
 ---
 
-### GitHub Stats
+### GitHub Streak
 
 <p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=dhilans2012&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Dhilan Saluja's GitHub Stats & Grade" />
+  <img src="https://streak-stats.demolab.com?user=dhilans2012&theme=tokyonight&hide_border=true" alt="Dhilan Saluja's GitHub Streak" />
 </p>
 
 ---
