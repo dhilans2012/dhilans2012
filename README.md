@@ -33,6 +33,14 @@
 
 ---
 
+### GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=dhilans2012&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Dhilan Saluja's GitHub Stats & Grade" />
+</p>
+
+---
+
 ### Contribution Snake
 
 <p align="center">
